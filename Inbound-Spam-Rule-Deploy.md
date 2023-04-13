@@ -2,6 +2,7 @@
 This code enables you to quickly deploy an inbound spam rule on Defender 365 for a single domian
 
 ## Code
+https://github.com/Nicholas-Head/Defender365/blob/main/InboundSpamDeploy
 
 ## Code Breakdown
 1. Creates a new hosted content filter policy with the name "Inbound Spam Policy" using the New-HostedContentFilterPolicy cmdlet.
